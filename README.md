@@ -33,3 +33,4 @@ sudo make install
 ## License
 
 BSD-3-Clause; see [LICENSE](LICENSE).
+# cutefish-settings

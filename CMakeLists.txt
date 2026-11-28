@@ -37,6 +37,7 @@ endforeach()
 set(SETTINGS_CORE_PAGE_SOURCES
     about/aboutinfo.cpp
     about/devicename.cpp
+    ai/aisettings.cpp
     accounts/accountorder.cpp
     accounts/password.cpp
     accounts/passwordchanger.cpp
